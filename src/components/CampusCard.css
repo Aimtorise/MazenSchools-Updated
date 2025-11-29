@@ -1,0 +1,101 @@
+.campus-card {
+    background: white;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition-normal);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.campus-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.campus-image-container {
+    position: relative;
+    height: 200px;
+    overflow: hidden;
+}
+
+.campus-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition-normal);
+}
+
+.campus-card:hover .campus-image {
+    transform: scale(1.05);
+}
+
+.campus-badge {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background: rgba(211, 47, 47, 0.9);
+    color: white;
+    padding: 0.25rem 0.75rem;
+    border-radius: var(--radius-full);
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.campus-content {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.campus-name {
+    font-size: 1.25rem;
+    color: var(--color-secondary);
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+
+.campus-details {
+    margin-bottom: 1.5rem;
+    flex-grow: 1;
+}
+
+.detail-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    margin-bottom: 0.75rem;
+    color: var(--color-text-light);
+    font-size: 0.95rem;
+}
+
+.detail-item .icon {
+    font-size: 1.1rem;
+    min-width: 20px;
+}
+
+.campus-features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.feature-tag {
+    background: var(--color-background-alt);
+    color: var(--color-text-main);
+    padding: 0.25rem 0.75rem;
+    border-radius: var(--radius-sm);
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+.btn-block {
+    width: 100%;
+    display: block;
+    text-align: center;
+}
